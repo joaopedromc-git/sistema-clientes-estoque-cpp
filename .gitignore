@@ -1,0 +1,44 @@
+# Compilação
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Binários e objetos C++
+*.exe
+*.dll
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+
+# Configurações locais e credenciais
+.env
+.env.*
+!.env.example
+scripts/config.local.ps1
+
+# Relatórios gerados
+exports/*
+!exports/.gitkeep
+
+# Editores
+.vscode/
+.idea/
+*.code-workspace
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.log
+*~
